@@ -4,193 +4,312 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>portfolio</title>
+
     <style>
         *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
-}
-
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
 
         header{
-          background-color: #333;
-          color:white;
-            text-align: center;
+            background-color:#333;
+            color:white;
+            text-align:center;
             padding:20px;
         }
-          nav{
-        background-color: #444;
-        color:white;
-        text-align: center;
-        padding:10px;
-    }
-    nav a{
-        color:white;
-        text-decoration:none;
-        margin:0 15px;
-        font-weight:bold;
-    }
-    nav a:hover{
-        color:gold;
-    }
-    .hero{
-        text-align: center;
-        padding: 60px 20px;
-    }
-    .profile-img{
-        width:180px;
-        height:180px;
-        border-radius: 50%;
-        object-fit: cover;
-        border:3px solid rgb(149, 149, 163);
-        box-shadow: 0 0 20px rgba(0,0,0,0.5);
-    }
-    .profile-img:hover{
-        transform: scale(1.2);
-    }
-    footer{
-        background-color: black;
-        color: white;
-        text-align: center;
-        padding: 10px 0;
-    }
-    section{
-    padding:40px 20px;
-    max-width:1000px;
-    margin:auto;
-}
 
-    .card{
-        background-color: #f4f4f4;
-        padding: 20px;
-        margin: 20px auto;
-        
-        border-radius: 10px;
-        box-shadow: 0 0 10px rgba(0,0,0,0.1);
-    }
-    .skills{
-    display:flex;
-    flex-wrap:wrap;
-    gap:10px;
-}
+        nav{
+            background-color:#444;
+            color:white;
+            text-align:center;
+            padding:10px;
+        }
 
-.skill{
-    background:#333;
-    color:white;
-    padding:10px 15px;
-    border-radius:20px;
-}
-form input,
-form textarea{
-    width:100%;
-    padding:10px;
-    margin:10px 0;
-}
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
 
-button{
-    background:#333;
-    color:white;
-    border:none;
-    padding:10px 20px;
-    cursor:pointer;
-}
+        nav a:hover{
+            color:gold;
+        }
 
-button:hover{
-    background:green;
-}
+        .hero{
+            text-align:center;
+            padding:60px 20px;
+        }
 
+        .profile-img{
+            width:180px;
+            height:180px;
+            border-radius:50%;
+            object-fit:cover;
+            border:3px solid rgb(149, 149, 163);
+            box-shadow:0 0 20px rgba(0,0,0,0.5);
+        }
 
- 
-        
-     </style>
-  
+        .profile-img:hover{
+            transform:scale(1.2);
+        }
+
+        footer{
+            background-color:black;
+            color:white;
+            text-align:center;
+            padding:10px 0;
+        }
+
+        section{
+            padding:40px 20px;
+            max-width:1000px;
+            margin:auto;
+        }
+
+        .card{
+            background-color:#f4f4f4;
+            padding:20px;
+            margin:20px auto;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .skills{
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+        }
+
+        .skill{
+            background:#333;
+            color:white;
+            padding:10px 15px;
+            border-radius:20px;
+        }
+
+        form input,
+        form textarea{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+        }
+
+        button{
+            background:#333;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:green;
+        }
+
+        /* Resume Button */
+        .resume-btn{
+            display:inline-block;
+            background:#333;
+            color:white;
+            text-decoration:none;
+            padding:10px 20px;
+            margin-top:15px;
+            border-radius:3px;
+        }
+
+        .resume-btn:hover{
+            background:green;
+        }
+    </style>
 </head>
+
 <body>
+
     <header>
-      <h1>  My Portfolio </h1>
-      <p>web developer |Reema</p>
+        <h1>My Portfolio</h1>
+        <p>web developer | Reema</p>
     </header>
+
     <nav>
-       <a href= #about>About</a>
-       <a href= #skills>Skills</a>
-       <a href= #contacts>contacts</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">contacts</a>
     </nav>
+
     <div class="hero">
+
         <img src="i.jpeg" class="profile-img">
+
         <h1 id="welcomeText">
-            Welcome to My Portfolio! 
+            Welcome to My Portfolio!
         </h1>
+
         <p>
-            frontend developer | HTML| CSS| JavaScript
+            frontend developer | HTML | CSS | JavaScript
         </p>
+
     </div>
+
+
+    <!-- About Section -->
     <section id="about">
-    <div class="card">
-        <h2>About Me</h2>
-        <p>
-            Hello! My name is Reema Gupta.
-            I am learning frontend development and building projects
-            using HTML, CSS and JavaScript.
 
-        </p>
-    </div>
-</section>
-<section id="skills">
-    <div class="card">
-        <h2>My Skills</h2>
-        <div class="skills">
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">C++</div>
-            <div class="skill">Python</div>
+        <div class="card">
+
+            <h2>About Me</h2>
+
+            <p>
+                Hello! My name is Reema Gupta.
+                I am learning frontend development and building projects
+                using HTML, CSS and JavaScript.
+            </p>
+
         </div>
-    </div>
-</section>
-<section id="contact">
-    <div class="card">
-        <h2>Contact Me</h2>
 
-        <form onsubmit="sendMessage(event)">
-            <input type="text" id="name" placeholder="Your Name" required>
+    </section>
 
-            <input type="email" id="email" placeholder="Your Email" required>
 
-            <textarea id="message" rows="5"
-             placeholder="Your Message"></textarea>
+    <!-- Skills Section -->
+    <section id="skills">
 
-            <button type="submit">Send Message</button>
-        </form>
+        <div class="card">
 
-        <p id="result"></p>
-    </div>
-</section>
+            <h2>My Skills</h2>
+
+            <div class="skills">
+
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">C++</div>
+                <div class="skill">Python</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Resume Section -->
+    <section id="resume">
+
+        <div class="card">
+
+            <h2>My Resume</h2>
+
+            <p>
+                Click below to download my resume.
+            </p>
+
+            <a href="resume.pdf"
+               download="Reema_Gupta_Resume.pdf"
+               class="resume-btn">
+
+                Download Resume
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <div class="card">
+
+            <h2>Contact Me</h2>
+
+            <form onsubmit="sendMessage(event)">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Your Message"
+                    required>
+                </textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+            <p id="result"></p>
+
+        </div>
+
+    </section>
 
 
     <footer>
-        <p>©  All rights reserved 2026 .</p>
+        <p>© All rights reserved 2026.</p>
     </footer>
- <script>
 
-// Welcome Text Animation
-const texts = [
-    "Welcome to My Portfolio",
-    "Frontend Developer | HTML | CSS | JavaScript",
-    "Passionate about creating beautiful and functional websites",
-    "Always eager to learn and grow as a developer"
-];
 
-let index = 0;
+    <script>
 
-setInterval(() => {
-    document.getElementById("welcomeText").innerHTML = texts[index];
-    index++;
+        // Welcome Text Animation
 
-    if(index === texts.length){
-        index = 0;
-    }
-}, 2000);
-</script>
+        const texts = [
+            "Welcome to My Portfolio",
+            "Frontend Developer | HTML | CSS | JavaScript",
+            "Passionate about creating beautiful and functional websites",
+            "Always eager to learn and grow as a developer"
+        ];
+
+        let index = 0;
+
+        setInterval(() => {
+
+            document.getElementById("welcomeText").innerHTML =
+                texts[index];
+
+            index++;
+
+            if(index === texts.length){
+                index = 0;
+            }
+
+        }, 2000);
+
+
+        // Contact Form
+
+        function sendMessage(event){
+
+            event.preventDefault();
+
+            document.getElementById("result").innerHTML =
+                "Thank you! Your message has been submitted.";
+
+            document.getElementById("result").style.color = "green";
+
+            event.target.reset();
+        }
+
+    </script>
+
 </body>
 </html>
+
